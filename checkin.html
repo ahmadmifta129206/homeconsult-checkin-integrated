@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Konfirmasi Kehadiran Mitra — Homeconsult Medika</title>
+<meta name="description" content="Verifikasi kehadiran tenaga kesehatan Homeconsult Medika di kediaman pasien." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="phone-stage">
+    <div class="card-app">
+      <div class="app-header" id="appHeaderVital">
+        <div class="top-row">
+          <span class="app-title">HOMECONSULT MEDIKA</span>
+          <svg class="vital-line" viewBox="0 0 160 34" style="width:56px;height:22px;">
+            <path class="trace" d="M0 17 H36 L44 4 L52 30 L60 17 H80 L88 4 L96 30 L104 17 H160" />
+          </svg>
+        </div>
+        <div class="url-chip">&#128274; <span id="urlChip">verify.homeconsult.co.id/checkin</span></div>
+      </div>
+      <div class="app-body">
+        <div class="status-pill" id="statusPill"><span class="dot"></span> Memuat verifikasi&hellip;</div>
+        <div id="appBody"></div>
+      </div>
+
+      <details class="dev-console">
+        <summary>&#9656; Lihat payload webhook (developer / QA)</summary>
+        <pre id="devPayload">{}</pre>
+      </details>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal-backdrop" id="reportModal">
+    <div class="modal">
+      <h3>Laporkan Kendala</h3>
+      <p style="font-size:13.5px;color:var(--slate);margin:0 0 12px;">Ceritakan singkat jika mitra tidak sesuai atau ada kendala lain.</p>
+      <textarea id="reportText" placeholder="Contoh: mitra yang datang berbeda dari foto di aplikasi..."></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalCancel">Batal</button>
+        <button class="btn btn-primary" id="modalSubmit">Kirim Laporan</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/checkin.js"></script>
+</body>
+</html>

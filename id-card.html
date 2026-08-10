@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Generator ID Card &amp; QR Mitra — Homeconsult Medika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="brand"><span class="mark">HC</span> Homeconsult Medika</a>
+    <nav class="nav-links">
+      <a href="index.html">Ringkasan</a>
+      <a href="id-card.html">Generator ID Card</a>
+      <a href="admin-dashboard.html">Dashboard Monitoring</a>
+    </nav>
+  </header>
+
+  <div class="builder-shell">
+    <form class="builder-form" id="cardForm">
+      <span class="eyebrow">Cetak ID Card</span>
+      <h2>Data Mitra &amp; Sesi</h2>
+      <p class="hint">Isi data di bawah untuk membuat ID Card CR80 lengkap dengan QR Code yang langsung bisa dipindai dari HP pasien — QR akan otomatis mengarah ke halaman konfirmasi di domain tempat situs ini di-hosting.</p>
+
+      <div class="field">
+        <label for="mitraId">ID Mitra</label>
+        <input type="text" id="mitraId" name="mitraId" value="HC-88392" />
+      </div>
+      <div class="field">
+        <label for="name">Nama Mitra</label>
+        <input type="text" id="name" name="name" value="Ns. Ahmad Fauzi, S.Kep" />
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="role">Peran / Spesialisasi</label>
+          <input type="text" id="role" name="role" value="Mitra Perawat / Fisioterapis" />
+        </div>
+        <div class="field">
+          <label for="str">No. STR</label>
+          <input type="text" id="str" name="str" value="120938402938401" />
+        </div>
+      </div>
+
+      <div class="field" style="margin-top:20px;">
+        <label for="session">ID Sesi Penugasan</label>
+        <input type="text" id="session" name="session" value="SESS-20260802-991" />
+      </div>
+      <div class="field">
+        <label for="patientName">Nama Pasien</label>
+        <input type="text" id="patientName" name="patientName" value="Ny. Suminah" />
+      </div>
+      <div class="field">
+        <label for="packageLabel">Paket Layanan</label>
+        <input type="text" id="packageLabel" name="packageLabel" value="Paket Fisioterapi - 60 Menit" />
+      </div>
+      <div class="field">
+        <label for="scheduleLabel">Jadwal Kunjungan</label>
+        <input type="text" id="scheduleLabel" name="scheduleLabel" value="Hari Ini, 14:00 WIB" />
+      </div>
+      <div class="field">
+        <label for="address">Alamat Pasien</label>
+        <input type="text" id="address" name="address" value="Jl. Mawar No. 12, Medan" />
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="lat">Latitude Rumah</label>
+          <input type="text" id="lat" name="lat" value="-3.595196" />
+        </div>
+        <div class="field">
+          <label for="long">Longitude Rumah</label>
+          <input type="text" id="long" name="long" value="98.672223" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="csWhatsapp">No. WhatsApp Customer Service</label>
+        <input type="text" id="csWhatsapp" name="csWhatsapp" value="6281234567890" />
+      </div>
+
+      <p class="hint" style="margin-top:18px;">Koordinat dipakai untuk validasi geofencing (radius kehadiran) saat mitra melakukan konfirmasi.</p>
+    </form>
+
+    <div class="builder-preview">
+      <div class="card-stage">
+        <div class="id-card front">
+          <div class="ic-brand">
+            <span class="mk">HC</span>
+            <div>
+              <span class="nm">HOMECONSULT</span>
+              <span class="tag">Integrated Homecare &amp; Home Service</span>
+            </div>
+          </div>
+          <div class="ic-body">
+            <div class="photo">FOTO<br/>MITRA</div>
+            <div class="id-meta">
+              <div class="pname" id="cardName">Ns. Ahmad Fauzi, S.Kep</div>
+              <div class="prole" id="cardRole">MITRA PERAWAT / FISIOTERAPIS</div>
+              <div class="pid" id="cardId">ID: HC-88392</div>
+            </div>
+          </div>
+          <div class="qr-corner" id="qrFront"></div>
+          <div class="scan-hint">Pasien / keluarga scan QR ini untuk konfirmasi kehadiran</div>
+        </div>
+
+        <div class="id-card back">
+          <div class="bk-head">KETENTUAN LAYANAN MITRA</div>
+          <div class="bk-title">Penting Untuk Pasien</div>
+          <ol>
+            <li>Scan QR Code di bagian depan ID Card ini saat mitra tiba di kediaman Anda.</li>
+            <li>Verifikasi nama dan foto mitra yang muncul di layar smartphone Anda.</li>
+            <li>Tekan tombol "Konfirmasi Kehadiran" untuk memulai waktu sesi resmi.</li>
+          </ol>
+          <div class="cs-row">
+            <div class="cs"><b>Layanan Pengaduan:</b><br/>WhatsApp 0812-3456-7890 &middot; www.homeconsult.co.id</div>
+            <div>
+              <div class="qr-back" id="qrBack"></div>
+              <div class="qr-back-label">Chat CS</div>
+            </div>
+          </div>
+          <div class="bk-foot">Kartu ini milik PT. Homeconsult Medika. Jika ditemukan, harap kembalikan ke kantor pusat.</div>
+        </div>
+      </div>
+
+      <div class="link-preview" id="linkPreview"></div>
+      <p class="hint" style="text-align:center;max-width:520px;">QR depan (besar) untuk <b>konfirmasi kehadiran</b> pasien. QR belakang (kecil) langsung membuka <b>chat WhatsApp Customer Service</b> — dua fungsi berbeda dalam satu kartu.</p>
+
+      <div class="preview-actions">
+        <button class="btn btn-primary" id="btnPrint">Cetak / Simpan sebagai PDF</button>
+        <button class="btn btn-ghost" id="btnCopyLink">Salin Tautan Konfirmasi</button>
+        <a class="btn btn-ghost" href="index.html">Kembali ke Ringkasan</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/idcard.js"></script>
+</body>
+</html>
